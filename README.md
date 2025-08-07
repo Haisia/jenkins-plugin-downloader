@@ -8,6 +8,18 @@
 - jenkins base image: jenkins/jenkins:2.522-jdk17 (https://hub.docker.com/r/jenkins/jenkins)
 - jenkinsci/plugin-installation-manager-tool: 2.13.2 (https://github.com/jenkinsci/plugin-installation-manager-tool/releases)
 
+### 설치 방법
+아래 두 방법중 한 가지를 선택 하여 `docker image` 를 얻을 수 있습니다.
+```shell
+# 이미지 직접 빌드 하기
+# 프로젝트 루트 경로에서
+docker build -t jenkins-plugin-downloader .
+
+# 빌드 된 이미지 docker hub 에서 pull 하기
+# https://hub.docker.com/repository/docker/wnsgur13579/jenkins-plugin-downloader/general
+docker pull wnsgur13579/jenkins-plugin-downloader:latest
+```
+
 ### 사용 방법
 1. 필요한 `plugins` 목록을 작성 합니다. `./plugins.txt` 가 예시 입니다. (사용 가능한 `plugin` 은 https://plugins.jenkins.io/ 에서 확인 할 수 있습니다.)
 2. 아래의 규칙으로 `docker container`를 실행 합니다.
