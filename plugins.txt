@@ -1,0 +1,2 @@
+gitlab-plugin:1.9.8
+pipeline-model-definition:2.2258.v4e96d2b_da_f9b_
